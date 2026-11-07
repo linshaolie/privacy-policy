@@ -501,6 +501,54 @@
           "caption": "日落聆听"
         }
       ]
+    },
+    {
+      "slug": "speakrecorder",
+      "name": "轻述",
+      "englishName": "SpeakRecorder",
+      "platform": "iOS App",
+      "status": "待上架",
+      "iconSrc": "SpeakRecorder/assets/app-icon.png",
+      "iconText": "述",
+      "accent": "#d1ef9e",
+      "accentSoft": "linear-gradient(135deg, #1b2420 0%, #43513b 100%)",
+      "tagline": "让表达，自然发生。",
+      "summary": "提词、录像、配乐与录后编辑，内容保存在本机。",
+      "description": "保存多篇台词并调节提词速度，使用前后摄像头录制，导入有权使用的配乐，录后调整美颜、背景和字幕，再保存到相册或通过系统分享导出。",
+      "highlights": [
+        "多篇台词、可调速度、全屏取景和录制倒计时。",
+        "美颜、背景和可编辑中文字幕，保留录像原片。",
+        "无需账户，本地保存；自动中文字幕依赖设备端离线能力。"
+      ],
+      "links": [
+        {
+          "label": "产品介绍",
+          "url": "SpeakRecorder/marketing.html"
+        },
+        {
+          "label": "支持页",
+          "url": "SpeakRecorder/support.html"
+        },
+        {
+          "label": "隐私政策",
+          "url": "SpeakRecorder/privacy-policy.html"
+        }
+      ],
+      "pages": [
+        {
+          "label": "产品介绍",
+          "url": "SpeakRecorder/marketing.html"
+        },
+        {
+          "label": "支持页",
+          "url": "SpeakRecorder/support.html"
+        },
+        {
+          "label": "隐私政策",
+          "url": "SpeakRecorder/privacy-policy.html"
+        }
+      ],
+      "images": []
     }
   ]
 }

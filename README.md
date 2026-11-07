@@ -195,3 +195,20 @@ Folder: / (root)
 - https://linshaolie.github.io/privacy-policy/MFWS/marketing.html
 
 发布前请在 App Store Connect 复核两个相声 target 的产品名称与下载链接。
+
+
+## 轻述 / SpeakRecorder（待发布）
+
+- `SpeakRecorder/privacy-policy.html`：中英双语隐私政策
+- `SpeakRecorder/support.html`：中英双语支持与常见问题
+- `SpeakRecorder/marketing.html`：产品介绍与英文摘要
+- `SpeakRecorder/APP_STORE.md`：商店文案、审核说明与填写清单
+- `SpeakRecorder/assets/app-icon.png`：实际应用图标
+
+2026-11-07 已完成本地页面，尚未发布。发布后的目标地址：
+
+- https://linshaolie.github.io/privacy-policy/SpeakRecorder/privacy-policy.html
+- https://linshaolie.github.io/privacy-policy/SpeakRecorder/support.html
+- https://linshaolie.github.io/privacy-policy/SpeakRecorder/marketing.html
+
+开发者：Shaolie Lin；支持与隐私邮箱：l_charlie@163.com。正式发布后核验 URL，再填写 App Store Connect。
