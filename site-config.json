@@ -505,20 +505,20 @@
     {
       "slug": "speakrecorder",
       "name": "轻述",
-      "englishName": "SpeakRecorder",
+      "englishName": "Confide Recorder",
       "platform": "iOS App",
       "status": "待上架",
       "iconSrc": "SpeakRecorder/assets/app-icon.png",
       "iconText": "述",
       "accent": "#d1ef9e",
       "accentSoft": "linear-gradient(135deg, #1b2420 0%, #43513b 100%)",
-      "tagline": "让表达，自然发生。",
-      "summary": "提词、录像、配乐与录后编辑，内容保存在本机。",
-      "description": "保存多篇台词并调节提词速度，使用前后摄像头录制，导入有权使用的配乐，录后调整美颜、背景和字幕，再保存到相册或通过系统分享导出。",
+      "tagline": "你读到哪，台词跟到哪",
+      "summary": "AI 智能跟读首次免费 30 分钟，手动和匀速提词、基础录像及原片导出免费。",
+      "description": "录制前点播放就能试读，录制时可跟读、匀速滚动或手动滑动。轻述 Pro 可从“文件”导入配乐，录后调整画面、添加字幕。",
       "highlights": [
-        "多篇台词、可调速度、全屏取景和录制倒计时。",
-        "美颜、背景和可编辑中文字幕，保留录像原片。",
-        "无需账户，本地保存；自动中文字幕依赖设备端离线能力。"
+        "无需注册，台词、原片和编辑草稿保存在本机。",
+        "跟读和自动字幕需要设备端离线语音资源。自动字幕只识别中文，其他语言可手动添加。",
+        "首次成片导出免费。试用后可看广告获得跟读时间或成片导出次数，也可买断 Pro 免广告不限次。"
       ],
       "links": [
         {
@@ -549,6 +549,76 @@
         }
       ],
       "images": []
+    },
+    {
+      "appStoreId": 6757504246,
+      "slug": "reflexblitz",
+      "name": "反应闪电战",
+      "englishName": "Reflex Blitz",
+      "platform": "iPhone · iPad",
+      "status": "已上架",
+      "iconSrc": "ReflexBlitz/assets/app-icon.png",
+      "iconText": "闪",
+      "accent": "#006d69",
+      "accentSoft": "#101026",
+      "tagline": "5 秒，你能点中多少次？",
+      "summary": "在不断缩小的圆圈里测手速，分享成绩卡，和好友比一比。",
+      "description": "手速挑战支持多指同时点击。想换个节奏？在精准点击里靠连击争取更多时间，或在危险闯关里挑战只停留 0.4 秒的目标。",
+      "highlights": [
+        "5 秒后查看平均每秒点击次数、个人纪录和下一个称号。",
+        "生成成绩卡发给好友，也可以登录 Game Center 查看排行榜。",
+        "支持简体中文和英文，适配 iPhone、iPhone Duo 和 iPad。"
+      ],
+      "links": [
+        {
+          "label": "App Store",
+          "url": "https://apps.apple.com/cn/app/%E5%8F%8D%E5%BA%94%E9%97%AA%E7%94%B5%E6%88%98/id6757504246",
+          "primary": true
+        },
+        {
+          "label": "产品介绍",
+          "url": "ReflexBlitz/marketing.html"
+        },
+        {
+          "label": "技术支持",
+          "url": "ReflexBlitz/support.html"
+        },
+        {
+          "label": "隐私政策",
+          "url": "ReflexBlitz/privacy-policy.html"
+        }
+      ],
+      "pages": [
+        {
+          "label": "产品介绍",
+          "url": "ReflexBlitz/marketing.html"
+        },
+        {
+          "label": "技术支持",
+          "url": "ReflexBlitz/support.html"
+        },
+        {
+          "label": "隐私政策",
+          "url": "ReflexBlitz/privacy-policy.html"
+        }
+      ],
+      "images": [
+        {
+          "src": "ReflexBlitz/assets/speed-zh-Hans.png",
+          "alt": "缩小的目标圆内显示已命中 34 次",
+          "caption": "5 秒手速挑战"
+        },
+        {
+          "src": "ReflexBlitz/assets/result-zh-Hans.png",
+          "alt": "命中 87 次，平均每秒 17.4 次",
+          "caption": "个人纪录与称号"
+        },
+        {
+          "src": "ReflexBlitz/assets/duo-zh-Hans.png",
+          "alt": "内屏横向并排显示成绩与分享按钮",
+          "caption": "iPhone Duo 展开视图"
+        }
+      ]
     }
   ]
 }

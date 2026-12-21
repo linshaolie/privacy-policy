@@ -1,57 +1,108 @@
-# 轻述的 App Store 页面与填写说明
+# 轻述 · Confide Recorder 商店与网页核对
 
-这些文件已在本地准备，尚未部署或提交审核。
+这份本地草稿对应 2026-12-17 的 iOS 1.0.0 (3)。应用 ID 为 `6831858873`，开发者 Shaolie Lin，联系邮箱 [l_charlie@163.com](mailto:l_charlie@163.com)。发布前以应用工程中的 `metadata/app-info/`、`metadata/version/1.0.0/` 和 `metadata/review/notes.txt` 为准。名称可用性、网页部署和远端审核资料仍需确认。
 
-开发者：Shaolie Lin  
-支持与隐私邮箱：l_charlie@163.com
+## 双语网页
 
-## 页面
+| 字段 | 简体中文 | English |
+| --- | --- | --- |
+| 隐私政策 | [privacy-policy.html](https://linshaolie.github.io/privacy-policy/SpeakRecorder/privacy-policy.html) | [Privacy Policy](https://linshaolie.github.io/privacy-policy/SpeakRecorder/privacy-policy.html#en) |
+| 支持 | [support.html](https://linshaolie.github.io/privacy-policy/SpeakRecorder/support.html) | [Support](https://linshaolie.github.io/privacy-policy/SpeakRecorder/support.html#en) |
+| 营销 | [marketing.html](https://linshaolie.github.io/privacy-policy/SpeakRecorder/marketing.html) | [Product](https://linshaolie.github.io/privacy-policy/SpeakRecorder/marketing.html#en) |
 
-| App Store Connect 字段 | 发布后的目标地址 |
-| --- | --- |
-| 隐私政策 URL | https://linshaolie.github.io/privacy-policy/SpeakRecorder/privacy-policy.html |
-| 支持 URL | https://linshaolie.github.io/privacy-policy/SpeakRecorder/support.html |
-| 营销 URL（可选） | https://linshaolie.github.io/privacy-policy/SpeakRecorder/marketing.html |
-
-以上是目标地址；发布后须实际打开检查能否公开访问，再填写到 App Store Connect。
-
-`privacy-policy.html`、`support.html` 为中英双语；`marketing.html` 为中文产品介绍及英文摘要。页面使用本地样式及应用图标，没有广告、统计脚本或第三方字体。
+三页均用本地图标和样式。英文入口定位到同一文件的 `#en` 正文。站点路径保留 `SpeakRecorder/`，目录首页的显示名称与商店品牌保持一致。
 
 ## 简体中文商店文案
 
-名称：轻述
+| 字段 | 目标内容 |
+| --- | --- |
+| 名称 | 轻述 · Confide Recorder |
+| 副标题 | AI 智能跟读，边提词边录像 |
+| 关键词 | 提词器,口播,台词,演讲,自媒体,字幕,短视频,美颜,滤镜,背景音乐,自拍 |
+| 宣传文本 | AI 智能跟读支持普通话和英语。你读到哪，台词跟到哪。手动、匀速提词和原片导出免费。跟读首次免费 30 分钟。用 Pro 添加配乐、调整画面或生成中文字幕，成片可免费导出 1 次。跟读和自动字幕需设备支持并备有离线语音资源。 |
 
-副标题：提词录像与背景音乐
+### 描述
 
-描述：
+```text
+把稿子放在镜头旁，打开「AI 智能跟读」。你读到哪，台词跟到哪。想停下来换口气，台词也会停下来。提词只在屏幕上显示，不会录进视频。
 
-轻述将提词、录像和配乐放在同一个创作流程中。
+提词与录像
+· 粘贴正文，留空标题就能自动命名。到台词库选一篇旧稿，或直接开拍。
+· AI 智能跟读首次免费 30 分钟，之后看完一次广告可用 30 分钟，每天最多 2 次。可用普通话或英语试读。开始录像后，按自己的节奏读就好。也可以匀速滚动，或用手指滑到想读的那一句。
+· 移动或缩放提词窗口，调整字号。用构图网格、前后摄像头和倒计时准备镜头。
+· 在作品里按名称和时长找到录像。随时免费保存原片到相册，或用系统分享。
 
-- 保存多篇标题台词，调节字号和滚动速度，暂停或手动定位。
-- 移动和缩放提词窗口，使用全屏取景、倒计时及构图网格。
-- 切换前后摄像头，导入有使用权的音乐，为录制和成片添加配乐。
-- 保留原片，录后调整基础美颜、滤镜、背景与可编辑字幕。
-- 从录像原声生成中文字幕；自动字幕需要设备端离线中文识别支持，也可手动添加。
-- 保存到相册，或通过系统分享导出。
+轻述 Pro
+· 录完后按需展开字幕、美颜、滤镜或背景工具。调整磨皮和美白程度，试试不同的色调，或把背景换成照片。
+· 自动字幕只识别原片中的中文语音。其他语言可手动添加。逐句修改文字和时间，再调整整段字幕的位置，开启的字幕会写入成片。
+· 录制前从系统“文件”选择有权使用的音频或视频。轻述在本机提取音轨，可调整音量，选择仅监听或混入成片。建议戴耳机录制。
 
-无需账户，台词、音视频和编辑草稿在本机保存与处理。提词台词不会写入成片；启用的字幕可以写入导出的视频。建议佩戴耳机录制配乐，并将重要作品另行导出备份。背景效果与处理速度取决于设备和素材。
+导出原片还是成片，由你选择
+原片和编辑草稿分开保留。新用户可免费导出 1 次带 Pro 编辑或配乐的成片，成功存入相册或系统确认分享完成后才扣次。预览、导出原片、取消、失败或拒绝相册权限都不扣次。试用后每天可看广告领取 1 次成片导出机会。一次买断轻述 Pro 可免广告、不限次数使用跟读和成片编辑导出，无需订阅。价格以 App Store 为准，打开“录像设置”，点“解锁轻述 Pro”即可购买或恢复购买。
 
-关键词：提词器,提词,录像,口播,视频录制,背景音乐,演讲,台词,字幕
+无需注册。台词、录像和编辑草稿保存在本机。跟读和自动中文字幕均在设备上处理，需设备支持并具备对应的离线语音资源。资源不可用时仍可匀速或手动提词，也可在 Pro 中手动添加字幕。使用数据分析默认关闭。换机或删除应用前，请另行备份重要视频。
+```
 
-版权字段可使用：2026 Shaolie Lin
+## English listing
 
-## 审核说明草稿
+| 字段 | 目标内容 |
+| --- | --- |
+| 名称 | Confide Recorder |
+| 副标题 | AI Voice Follow Teleprompter |
+| 关键词 | script,captions,subtitles,speech,creator,vlog,camera,background,music,talking head,presentation |
+| 宣传文本 | Try 30 minutes of AI Voice Follow and one edited export free. Watch ads for more or unlock unlimited ad-free access with Pro. Export originals for free. |
 
-轻述是提词录像工具，无需登录，无内购。允许相机和麦克风权限后，在“台词”新建标题和正文，按红色按钮录制并再次点击停止。“音乐”可通过系统文件选择器导入音频或从视频提取音轨，当前版本也提供 HTTPS 媒体直链导入；提取、配乐合成和编辑处理在设备上完成。屏幕台词不会写入成片。预览页可调整美颜、背景和字幕，并保存到相册或打开系统分享。自动字幕仅使用设备端中文识别，不支持时可手动添加。设置中可直接阅读隐私政策并通过邮件联系开发者。
+### 描述
 
-English review notes: SpeakRecorder is a prompting and recording utility with no login or in-app purchases. Allow camera and microphone access, create a titled script, and use the red button to record and stop. Music can be imported through the system file picker, with local audio extraction from video; the current build also has an HTTPS media URL import feature. Editing and compositing run locally. Prompter text is not burned into recordings. The review screen supports effects, background editing, editable subtitles, saving to Photos, and system sharing. Automatic subtitles require on-device Chinese recognition; manual subtitles are available otherwise. The in-app privacy policy includes the developer’s contact email.
+```text
+Keep your script close to the lens. AI Voice Follow scrolls as you speak and holds your place when you pause. Your script stays on screen and out of the video.
 
-## 提交前仍须核实
+Prompting and recording
+• Paste a script and leave the title blank to name it automatically. Reuse a saved script or record without one.
+• The first 30 minutes of AI Voice Follow are free. After that, watch an ad for 30 minutes up to twice a day. Choose Mandarin or English and tap play to rehearse. During recording, let the script follow your voice, scroll at a steady speed or drag to any line.
+• Move and resize the prompter, adjust the text size and frame your shot with the grid. Switch cameras or set a countdown.
+• Find a take by name and duration in Recordings. Save the original to Photos or share it for free, as often as you like.
 
-- 页面仅本地完成；先验证正式公开 URL。
-- 隐私问卷应以最终提交构建的实际行为为准，区分本地处理、主动导出、用户指定网站请求和开发者收到的支持邮件。未接入广告、分析或第三方崩溃采集 SDK，但仍需核验网络导入及相关来源的数据处理。
-- 公开链接不等于获得素材下载和转换授权。现有网络导入功能的来源授权风险不能通过隐私政策或“用户负责”条款消除；提交前应限制为已获授权来源或移除任意直链入口。若修改功能，同步更新页面和审核说明。
-- 确认最终支持 iPhone / iPad 的范围及截图规格；不要声称未验证的设备能力。
-- 实体设备的录制、权限拒绝与恢复、字幕、背景效果、长片与低空间验收仍需完成。
-- 审核联系人的电话等资料按真实信息在 App Store Connect 中填写，本文件不虚构未提供的资料。
-- 正式签名、上传和发布须单独执行；本次未进行这些操作。
+Confide Recorder Pro
+• After recording, open Captions, Retouch, Filters or Background to make adjustments. Smooth and brighten skin, blur the background or replace it with a photo.
+• Automatic captions recognize Chinese speech only, using the original recording. Add captions in other languages by hand. Edit the text and timing, then choose where captions appear in the finished video.
+• Before recording, use Files to choose audio or video you own or have permission to use. Confide Recorder extracts the audio on your device. Adjust the volume and choose whether to hear the track only while recording or mix it into the export. Headphones help prevent echo.
+
+Choose which version to export
+Your original and edits are kept separately. New users get one free export with Pro edits or music. It counts only when Photos saves the edited video or iOS confirms a successful share. Previewing, exporting the original, canceling, denying Photos access and failed exports leave the trial available.
+
+After the trial, you can watch an ad to earn one edited export per day. A one-time Pro purchase unlocks unlimited ad-free Voice Follow, editing and edited exports. There is no subscription. In Recording Settings, tap Unlock Confide Recorder Pro to see the App Store price, buy Pro or restore a purchase.
+
+No sign-in is required. Scripts, recordings and edits stay on your device. AI Voice Follow and automatic Chinese captions require a supported device and the relevant on-device speech resources. If unavailable, use manual or constant-speed scrolling and add captions by hand in Pro. Usage analytics are off by default. Back up important videos before switching devices or deleting the app.
+```
+
+## 双语审核备注
+
+```text
+轻述 · Confide Recorder 1.0.0 (3)
+
+无需登录。台词库、手动与匀速提词、基础录像和原片保存与分享免费。
+
+1. 允许相机和麦克风。点“添加台词”，输入或粘贴正文，标题可留空。点“保存并使用”。在录制页点“匀速”，切换到“AI 智能跟读”。选普通话或英语，点播放试读。按系统提示允许语音识别，若显示离线资源下载选项可从语言菜单下载。跟读需设备和语言资源支持，不可用时可手动滑动或匀速滚动。
+2. 点红色按钮开始录像，朗读台词，再点一次停止。提词不会录进视频。录后在预览页点“字幕”生成中文字幕，或手动添加其他语言的字幕。自动生成只识别原片的中文语音，需端侧中文资源。可分别展开美颜、滤镜和背景。要测试配乐，请在录制前通过“配乐”从系统“文件”选取有权使用的音频或视频，在本机提取音轨并选择混入成片。
+3. 有编辑时，保存或分享可选原片或成片。新用户可免费导出 1 次带上述 Pro 编辑或配乐的成片。仅在写入相册成功或系统报告分享完成且无错误时扣次。导出原片、取消、失败、拒绝相册权限均不扣次。
+4. AI 智能跟读首次免费 30 分钟，之后看完一次广告可用 30 分钟，每天最多 2 次。试用后每天可看广告领取 1 次成片导出机会。一次买断轻述 Pro 可免广告、不限次数使用跟读和成片编辑导出，无需订阅。跟读到期后点“AI 智能跟读”，成片试用后点配乐或预览页编辑工具，可主动选择 AdMob 激励广告。提前关闭或加载失败不发奖励。无需先用完试用，直接进入“录像设置 → 解锁轻述 Pro”即可查看价格、购买或恢复购买。商品 ID 为 com.shaolie.SpeakRecorder.pro.lifetime。
+5. 跟读和自动字幕均在设备上处理。Firebase Analytics 默认关闭，可在“录像设置 → 隐私与数据”开启或关闭。“录像设置 → 隐私政策”打开公开网页。
+
+Confide Recorder 1.0.0 (3)
+
+No sign-in is required. Scripts, manual and fixed-speed prompting, basic recording and original exports are free.
+
+1. Allow camera and microphone access. Tap Add Script, enter text and tap Save & Use. The title is optional. On the recording screen, tap Fixed Speed and choose AI Voice Follow. Then select Mandarin or English and tap play to rehearse. Allow speech recognition if prompted. Download offline resources from the language menu if offered. This requires a supported device and on-device resources for the selected language. Manual scrolling and constant-speed prompting are also available.
+2. Tap the red button, read aloud and tap again to stop. The script is never recorded. Open Captions in Preview. Automatic captions use Chinese speech from the original recording only and require on-device Chinese resources. Add other languages manually. Open the retouch, filter and background tools individually. To test music, open Music before recording, choose authorized audio or video through Files and include the track in the mix. Audio extraction runs locally.
+3. When edits are present, save or share either the original or the edited video. New users get one free export with Pro edits or music. It counts only after Photos saves the edited video or iOS reports a completed share without error. Original exports, cancellation, denied Photos access and failed exports do not count.
+4. The first 30 minutes of AI Voice Follow are free. After that, watch an ad for 30 minutes up to twice a day. After the trial, you can watch an ad to earn one edited export per day. A one-time Pro purchase unlocks unlimited ad-free Voice Follow, editing and edited exports. To see the voluntary AdMob offer, select AI Voice Follow after expiry, or Music or an editing tool after using the export trial. Skipped or failed ads grant no reward. Open Recording Settings → Unlock Confide Recorder Pro at any time to see the price, purchase or select Restore Purchases. Product ID is com.shaolie.SpeakRecorder.pro.lifetime.
+5. AI Voice Follow and automatic captions run on device. Firebase Analytics is off by default and can be enabled or disabled under Recording Settings → Privacy & Data. Recording Settings → Privacy Policy opens the public policy.
+```
+
+## 发布前确认
+
+- 核对最终版本的跟读、字幕、试用扣次、恢复购买、邮箱和政策更新日期，再经明确授权部署。检查三个公开地址和英文锚点、设置内隐私链接及站点首页。
+- 对照 Release 归档隐私报告与真实数据流，确认 Firebase Analytics 默认关闭、开关前后行为、应用实例标识、地区、诊断和购买事件等问卷选项。区分本机处理、文件提供方、用户导出、系统备份、支持邮件和网页访问。由开发者确认并核查 App 隐私问卷是否已发布。
+- 2026-12-15 审查时中国大陆免费下载，Pro 价格 6 元，首个内购仍为 `MISSING_METADATA`。补审核截图和其他缺项，沙盒验证购买、取消及恢复。首次内购需与 App 版本一起送审。
+- 由开发者核实素材授权和内容版权声明、审核联系人、设备组与截图。在最终 iPhone 和 iPad 构建上完成权限、录制、导出和低存储等验收。当前草稿未写入远端，也未提交审核。

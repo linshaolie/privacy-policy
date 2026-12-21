@@ -212,3 +212,15 @@ Folder: / (root)
 - https://linshaolie.github.io/privacy-policy/SpeakRecorder/marketing.html
 
 开发者：Shaolie Lin；支持与隐私邮箱：l_charlie@163.com。正式发布后核验 URL，再填写 App Store Connect。
+
+## 反应闪电战 / Reflex Blitz
+
+中英文页面与游戏截图位于 `ReflexBlitz/`。页面默认跟随浏览器语言，链接追加 `?lang=zh` 或 `?lang=en` 可指定语言。三页均可直接通过本地文件预览，关闭 JavaScript 时两种语言依次显示。
+
+| App Store Connect 字段 | GitHub Pages 目标地址 |
+| --- | --- |
+| 隐私政策 | https://linshaolie.github.io/privacy-policy/ReflexBlitz/privacy-policy.html |
+| 技术支持 | https://linshaolie.github.io/privacy-policy/ReflexBlitz/support.html |
+| 营销网址 | https://linshaolie.github.io/privacy-policy/ReflexBlitz/marketing.html |
+
+发布后先核对以上地址，再填写 App Store Connect。更新广告、分析、诊断、分享或 Game Center 功能时，请同步复核隐私政策和 App 隐私披露。
