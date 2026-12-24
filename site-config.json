@@ -619,6 +619,46 @@
           "caption": "iPhone Duo 展开视图"
         }
       ]
+    },
+    {
+      "slug": "bookpocket",
+      "name": "另一个书架",
+      "englishName": "BookPocket",
+      "platform": "iPhone · iPad",
+      "status": "待发布",
+      "iconSrc": "BookPocket/assets/app-icon.png",
+      "iconText": "书",
+      "accent": "#216958",
+      "accentSoft": "#e0efe7",
+      "tagline": "把想读的书收进同一个书架。",
+      "summary": "从微信读书和掌阅收藏书籍链接，按分类整理，点书封回到原来的阅读应用。",
+      "description": "从系统分享菜单保存书籍，或粘贴链接和分享文案。可以预览微信读书的公开书单，批量加入分类。书架保存在设备上，无需注册书架账号。",
+      "highlights": [
+        "置顶常读的书，按来源、分类和书名搜索。",
+        "把一个分类放上主屏幕，或通过实时活动手动计时。",
+        "导出本地书架备份，在换设备时合并恢复。"
+      ],
+      "links": [
+        {
+          "label": "技术支持",
+          "url": "BookPocket/support.html"
+        },
+        {
+          "label": "隐私政策",
+          "url": "BookPocket/privacy-policy.html"
+        }
+      ],
+      "pages": [
+        {
+          "label": "技术支持",
+          "url": "BookPocket/support.html"
+        },
+        {
+          "label": "隐私政策",
+          "url": "BookPocket/privacy-policy.html"
+        }
+      ],
+      "images": []
     }
   ]
 }
